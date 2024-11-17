@@ -1,4 +1,4 @@
-# Next.js 자동 배포 CI/CD 파이프라인 Wiki
+[# Next.js 자동 배포 CI/CD 파이프라인 Wiki
 
 ## 목차
 1. [워크플로우 설정 가이드](workflow-guide.md)
@@ -43,4 +43,4 @@
 
 - GitHub 저장소의 안전한 민감 정보 보관
 - AWS 인증 정보 등 중요 값 보호
-- AWS 접근 키, 시크릿 키, 리전 정보 등 저장
+- AWS 접근 키, 시크릿 키, 리전 정보 등 저장](https://github.com/sssssubin/front_3rd_chapter4-1.wiki.git)
