@@ -3,7 +3,6 @@
 ## 목차
 1. [워크플로우 설정 가이드](workflow-guide.md)
 2. [CDN과 성능 최적화](cdn-performance.md)
-3. [AWS 서비스 설정](aws-setup.md)
 
 
 ## 2. 주요 링크 및 개념
